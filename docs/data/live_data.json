@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23 22:22 UTC",
-  "date": "2026-12-23",
+  "updated": "2026-12-24 03:57 UTC",
+  "date": "2026-12-24",
   "kp": {
     "kp_max_24h": 0,
     "kp_current": 0,
@@ -8,7 +8,7 @@
     "is_storm": false,
     "recent_values": [],
     "source": "NOAA SWPC",
-    "fetched": "2026-12-23 22:22 UTC"
+    "fetched": "2026-12-24 03:57 UTC"
   },
   "nmp": {
     "lat": 85.778,
@@ -19,17 +19,25 @@
     "ratio": 21.6,
     "ratio_ok": true,
     "source": "NOAA NGDC NP.xy",
-    "fetched": "2026-12-23 22:22 UTC"
+    "fetched": "2026-12-24 03:57 UTC"
   },
   "aao": {
     "latest": 0.995,
     "weekly_mean": 0.634,
     "days_positive_7d": 6,
     "source": "CPC/NOAA (monthly.aao.index.b79.current.ascii)",
-    "fetched": "2026-12-23 22:22 UTC"
+    "fetched": "2026-12-24 03:57 UTC"
   },
   "alerts": {
     "recent_storm_alerts": [
+      {
+        "time": "2026-12-24 03:54:30.267",
+        "summary": "Space Weather Message Code: WARK05  Serial Number: 2280  Issue Time: 2026 Dec 24 0354 UTC    EXTENDED WARNING: Geomagnetic K-index of 5 expected Extension to Serial Number: 2279 Valid From: 2026 Dec 2"
+      },
+      {
+        "time": "2026-12-24 03:29:43.230",
+        "summary": "Space Weather Message Code: WARK05  Serial Number: 2279  Issue Time: 2026 Dec 24 0329 UTC    EXTENDED WARNING: Geomagnetic K-index of 5 expected Extension to Serial Number: 2278 Valid From: 2026 Dec 2"
+      },
       {
         "time": "2026-12-23 18:37:35.353",
         "summary": "Space Weather Message Code: ALTK05  Serial Number: 2065  Issue Time: 2026 Dec 23 1837 UTC    ALERT: Geomagnetic K-index of 5  Threshold Reached: 2026 Dec 23 1800 UTC Synoptic Period: 1800-2100 Active "
@@ -41,26 +49,18 @@
       {
         "time": "2026-12-22 05:38:54.130",
         "summary": "Space Weather Message Code: WATA20  Serial Number: 1146  Issue Time: 2026 Dec 22 0538 UTC    WATCH: Geomagnetic Storm Category G1 Predicted  Highest Storm Level Predicted by Day: Dec 23:  None (Below "
-      },
-      {
-        "time": "2026-12-18 14:57:31.720",
-        "summary": "Space Weather Message Code: WATA20  Serial Number: 1145  Issue Time: 2026 Dec 18 1457 UTC    WATCH: Geomagnetic Storm Category G1 Predicted  Highest Storm Level Predicted by Day: Dec 19:  None (Below "
-      },
-      {
-        "time": "2026-12-18 14:57:25.647",
-        "summary": "Space Weather Message Code: WATA20  Serial Number: 1144  Issue Time: 2026 Dec 18 1457 UTC    CANCEL WATCH: Geomagnetic Storm Category G1 Predicted  Cancel Serial Number: 1143 Original Issue Time: 2026"
       }
     ],
-    "alert_count_48h": 7,
-    "fetched": "2026-12-23 22:22 UTC"
+    "alert_count_48h": 9,
+    "fetched": "2026-12-24 03:57 UTC"
   },
   "schumann": {
     "tomsk_live": true,
-    "amplitude_index": 0.079,
+    "amplitude_index": 0.094,
     "suppression_flag": true,
     "heartmath_backup": "https://www.heartmath.org/gci/gcms/live-data/spectrogram-calendar/",
     "status": "Suppressed (auto-flagged \u2014 needs human confirm)",
-    "fetched": "2026-12-23 22:22 UTC",
+    "fetched": "2026-12-24 03:57 UTC",
     "pixel_count": 67728
   }
 }
