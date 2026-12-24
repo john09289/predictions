@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24 12:54 UTC",
+  "updated": "2026-12-24 22:17 UTC",
   "date": "2026-12-24",
   "kp": {
     "kp_max_24h": 0,
@@ -8,54 +8,59 @@
     "is_storm": false,
     "recent_values": [],
     "source": "NOAA SWPC",
-    "fetched": "2026-12-24 12:54 UTC"
+    "fetched": "2026-12-24 22:17 UTC"
   },
   "nmp": {
-    "lat": null,
-    "lon": null,
-    "ratio": null,
-    "fetched": "2026-12-24 12:54 UTC"
+    "lat": 85.778,
+    "lon": 138.057,
+    "year": 2025.0,
+    "delta_lat": -0.18,
+    "delta_lon": -3.888,
+    "ratio": 21.6,
+    "ratio_ok": true,
+    "source": "NOAA NGDC NP.xy",
+    "fetched": "2026-12-24 22:17 UTC"
   },
   "aao": {
     "latest": 0.995,
     "weekly_mean": 0.634,
     "days_positive_7d": 6,
     "source": "CPC/NOAA (monthly.aao.index.b79.current.ascii)",
-    "fetched": "2026-12-24 12:54 UTC"
+    "fetched": "2026-12-24 22:17 UTC"
   },
   "alerts": {
     "recent_storm_alerts": [
       {
-        "time": "2026-12-24 08:07:01.490",
-        "summary": "Space Weather Message Code: ALTK05  Serial Number: 2067  Issue Time: 2026 Dec 24 0807 UTC    ALERT: Geomagnetic K-index of 5  Threshold Reached: 2026 Dec 24 0806 UTC Synoptic Period: 0600-0900 Active "
+        "time": "2026-12-24 20:46:40.557",
+        "summary": "Space Weather Message Code: ALTK06  Serial Number: 731  Issue Time: 2026 Dec 24 2046 UTC    ALERT: Geomagnetic K-index of 6  Threshold Reached: 2026 Dec 24 2040 UTC Synoptic Period: 1800-2100 Active W"
       },
       {
-        "time": "2026-12-24 06:01:02.940",
-        "summary": "Space Weather Message Code: ALTK06  Serial Number: 730  Issue Time: 2026 Dec 24 0601 UTC    ALERT: Geomagnetic K-index of 6  Threshold Reached: 2026 Dec 24 0600 UTC Synoptic Period: 0600-0900 Active W"
+        "time": "2026-12-24 18:41:44.833",
+        "summary": "Space Weather Message Code: ALTK05  Serial Number: 2070  Issue Time: 2026 Dec 24 1841 UTC    ALERT: Geomagnetic K-index of 5  Threshold Reached: 2026 Dec 24 1833 UTC Synoptic Period: 1800-2100 Active "
       },
       {
-        "time": "2026-12-24 05:28:06.463",
-        "summary": "Space Weather Message Code: WARK05  Serial Number: 2280  Issue Time: 2026 Dec 24 0528 UTC    EXTENDED WARNING: Geomagnetic K-index of 5 expected Extension to Serial Number: 2280 Valid From: 2026 Dec 2"
+        "time": "2026-12-24 17:47:41.247",
+        "summary": "Space Weather Message Code: WARK06  Serial Number: 675  Issue Time: 2026 Dec 24 1747 UTC    WARNING: Geomagnetic K-index of 6 expected  Valid From: 2026 Dec 24 1746 UTC Valid To: 2026 Dec 24 2359 UTC "
       },
       {
-        "time": "2026-12-24 05:18:00.527",
-        "summary": "Space Weather Message Code: WARK06  Serial Number: 674  Issue Time: 2026 Dec 24 0518 UTC    WARNING: Geomagnetic K-index of 6 expected  Valid From: 2026 Dec 24 0517 UTC Valid To: 2026 Dec 24 0900 UTC "
+        "time": "2026-12-24 17:46:12.210",
+        "summary": "Space Weather Message Code: WARK05  Serial Number: 2281  Issue Time: 2026 Dec 24 1746 UTC    EXTENDED WARNING: Geomagnetic K-index of 5 expected Extension to Serial Number: 2280 Valid From: 2026 Dec 2"
       },
       {
-        "time": "2026-12-24 04:47:20.630",
-        "summary": "Space Weather Message Code: ALTK05  Serial Number: 2066  Issue Time: 2026 Dec 24 0447 UTC    ALERT: Geomagnetic K-index of 5  Threshold Reached: 2026 Dec 24 0436 UTC Synoptic Period: 0300-0600 Active "
+        "time": "2026-12-24 17:35:16.893",
+        "summary": "Space Weather Message Code: WATA20  Serial Number: 1147  Issue Time: 2026 Dec 24 1735 UTC    WATCH: Geomagnetic Storm Category G1 Predicted  Highest Storm Level Predicted by Day: Dec 25:  G1 (Minor)  "
       }
     ],
-    "alert_count_48h": 10,
-    "fetched": "2026-12-24 12:54 UTC"
+    "alert_count_48h": 14,
+    "fetched": "2026-12-24 22:17 UTC"
   },
   "schumann": {
     "tomsk_live": true,
-    "amplitude_index": 0.117,
+    "amplitude_index": 0.075,
     "suppression_flag": true,
     "heartmath_backup": "https://www.heartmath.org/gci/gcms/live-data/spectrogram-calendar/",
     "status": "Suppressed (auto-flagged \u2014 needs human confirm)",
-    "fetched": "2026-12-24 12:54 UTC",
+    "fetched": "2026-12-24 22:17 UTC",
     "pixel_count": 67728
   }
 }
