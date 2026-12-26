@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26 03:41 UTC",
+  "updated": "2026-12-26 12:02 UTC",
   "date": "2026-12-26",
   "kp": {
     "kp_max_24h": 0,
@@ -8,7 +8,7 @@
     "is_storm": false,
     "recent_values": [],
     "source": "NOAA SWPC",
-    "fetched": "2026-12-26 03:41 UTC"
+    "fetched": "2026-12-26 12:02 UTC"
   },
   "nmp": {
     "lat": 85.778,
@@ -19,14 +19,14 @@
     "ratio": 21.6,
     "ratio_ok": true,
     "source": "NOAA NGDC NP.xy",
-    "fetched": "2026-12-26 03:41 UTC"
+    "fetched": "2026-12-26 12:02 UTC"
   },
   "aao": {
     "latest": 0.995,
     "weekly_mean": 0.634,
     "days_positive_7d": 6,
     "source": "CPC/NOAA (monthly.aao.index.b79.current.ascii)",
-    "fetched": "2026-12-26 03:41 UTC"
+    "fetched": "2026-12-26 12:02 UTC"
   },
   "alerts": {
     "recent_storm_alerts": [
@@ -51,8 +51,8 @@
         "summary": "Space Weather Message Code: WATA20  Serial Number: 1147  Issue Time: 2026 Dec 24 1735 UTC    WATCH: Geomagnetic Storm Category G1 Predicted  Highest Storm Level Predicted by Day: Dec 25:  G1 (Minor)  "
       }
     ],
-    "alert_count_48h": 14,
-    "fetched": "2026-12-26 03:41 UTC"
+    "alert_count_48h": 13,
+    "fetched": "2026-12-26 12:02 UTC"
   },
   "schumann": {
     "tomsk_live": true,
@@ -60,7 +60,7 @@
     "suppression_flag": true,
     "heartmath_backup": "https://www.heartmath.org/gci/gcms/live-data/spectrogram-calendar/",
     "status": "Suppressed (auto-flagged \u2014 needs human confirm)",
-    "fetched": "2026-12-26 03:41 UTC",
+    "fetched": "2026-12-26 12:02 UTC",
     "pixel_count": 67728
   }
 }
