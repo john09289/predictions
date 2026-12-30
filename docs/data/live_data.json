@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29 22:55 UTC",
-  "date": "2026-12-29",
+  "updated": "2026-12-30 03:58 UTC",
+  "date": "2026-12-30",
   "kp": {
     "kp_max_24h": 0,
     "kp_current": 0,
@@ -8,7 +8,7 @@
     "is_storm": false,
     "recent_values": [],
     "source": "NOAA SWPC",
-    "fetched": "2026-12-29 22:55 UTC"
+    "fetched": "2026-12-30 03:58 UTC"
   },
   "nmp": {
     "lat": 85.778,
@@ -19,17 +19,21 @@
     "ratio": 21.6,
     "ratio_ok": true,
     "source": "NOAA NGDC NP.xy",
-    "fetched": "2026-12-29 22:55 UTC"
+    "fetched": "2026-12-30 03:58 UTC"
   },
   "aao": {
     "latest": 0.995,
     "weekly_mean": 0.634,
     "days_positive_7d": 6,
     "source": "CPC/NOAA (monthly.aao.index.b79.current.ascii)",
-    "fetched": "2026-12-29 22:55 UTC"
+    "fetched": "2026-12-30 03:58 UTC"
   },
   "alerts": {
     "recent_storm_alerts": [
+      {
+        "time": "2026-12-30 01:22:07.327",
+        "summary": "Space Weather Message Code: WARK05  Serial Number: 2283  Issue Time: 2026 Dec 30 0122 UTC    WARNING: Geomagnetic K-index of 5 expected  Valid From: 2026 Dec 30 0121 UTC Valid To: 2026 Dec 30 0600 UTC"
+      },
       {
         "time": "2026-12-29 22:11:20.893",
         "summary": "Space Weather Message Code: WATA20  Serial Number: 1148  Issue Time: 2026 Dec 29 2211 UTC    WATCH: Geomagnetic Storm Category G1 Predicted  Highest Storm Level Predicted by Day: Dec 30:  G1 (Minor)  "
@@ -45,22 +49,18 @@
       {
         "time": "2026-12-24 18:41:44.833",
         "summary": "Space Weather Message Code: ALTK05  Serial Number: 2070  Issue Time: 2026 Dec 24 1841 UTC    ALERT: Geomagnetic K-index of 5  Threshold Reached: 2026 Dec 24 1833 UTC Synoptic Period: 1800-2100 Active "
-      },
-      {
-        "time": "2026-12-24 17:47:41.247",
-        "summary": "Space Weather Message Code: WARK06  Serial Number: 675  Issue Time: 2026 Dec 24 1747 UTC    WARNING: Geomagnetic K-index of 6 expected  Valid From: 2026 Dec 24 1746 UTC Valid To: 2026 Dec 24 2359 UTC "
       }
     ],
-    "alert_count_48h": 10,
-    "fetched": "2026-12-29 22:55 UTC"
+    "alert_count_48h": 9,
+    "fetched": "2026-12-30 03:58 UTC"
   },
   "schumann": {
     "tomsk_live": true,
-    "amplitude_index": 0.077,
+    "amplitude_index": 0.084,
     "suppression_flag": true,
     "heartmath_backup": "https://www.heartmath.org/gci/gcms/live-data/spectrogram-calendar/",
     "status": "Suppressed (auto-flagged \u2014 needs human confirm)",
-    "fetched": "2026-12-29 22:55 UTC",
+    "fetched": "2026-12-30 03:58 UTC",
     "pixel_count": 67728
   }
 }
